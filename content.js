@@ -5,10 +5,10 @@
 window.INVITACION = {
   nombre: "Mi persona favorita",
   fecha: "7 de enero de 2027",
-  fechaApertura: "2027-01-07T00:00:00-05:00",
-  frasePortada: "Una fecha, una historia, nosotros.",
-  textoPortada: "Hay días que pasan y otros que se quedan para siempre. Quiero regalarte uno de esos días: sin afanes, sin pendientes y con muchas razones para sonreír. Solo tienes que venir con ganas de compartirlo conmigo.",
-  firma: "Preparado con amor, para ti",
+  fechaApertura: "2026-01-07T00:00:00-05:00",
+  frasePortada: "Estás invitada, ponte hermosa",
+  textoPortada: "Mi anorcito, el día de hoy te entrego esta invitación la cuál nos acompañará este próximo 7",
+  firma: "Preparado con mucho amor, para ti",
 
   // Añadiremos aquí la canción cuando me compartas el enlace o archivo.
   // Para audio directo, pega una URL que termine en .mp3 o .m4a.
@@ -16,7 +16,7 @@ window.INVITACION = {
   nombreCancion: "Nuestra canción",
 
   // Claves de ejemplo: cámbialas por palabras que tú le dirás en persona.
-  claveAlmuerzo: "PRIMERBRINDIS",
+  claveAlmuerzo: "PINGIS",
   claveSorpresa: "CONTIGO",
   claveActividades: "NUESTROMOMENTO",
   claveFinal: "SIEMPRE",
