@@ -6,9 +6,7 @@ window.INVITACION = {
   nombre: "Mi persona favorita",
   fecha: "7 de enero de 2027",
   fechaApertura: "2027-01-07T00:00:00-05:00",
-  frasePortada: "Una fecha,
-una historia,
-nosotros.",
+  frasePortada: "Una fecha, una historia, nosotros.",
   textoPortada: "Hay días que pasan y otros que se quedan para siempre. Quiero regalarte uno de esos días: sin afanes, sin pendientes y con muchas razones para sonreír. Solo tienes que venir con ganas de compartirlo conmigo.",
   firma: "Preparado con amor, para ti",
 
