@@ -58,15 +58,7 @@ window.INVITACION = {
       etiqueta: "Capítulo IV · Lo que quiero decirte",
       titulo: "Una carta para ti",
       subtitulo: "Quiero que leas esto con calma.",
-      carta: "No sé si existe una manera perfecta de poner en palabras lo que alguien significa para uno, pero hoy quiero intentarlo.
-
-Me gusta lo que somos cuando estamos juntos: las conversaciones que se alargan, las risas por cualquier cosa, los momentos tranquilos y también todo lo que vamos aprendiendo el uno del otro. Me gusta descubrir nuevas partes de ti y encontrar motivos para admirarte incluso en los detalles más pequeños.
-
-No quiero prometerte una historia en la que todo sea perfecto. Quiero ofrecerte algo más real: mis ganas de cuidarnos, de escucharte, de apoyarte, de celebrar tus alegrías y de acompañarte cuando las cosas no sean tan fáciles. Quiero seguir conociéndote, elegirte en los días simples y construir contigo recuerdos que algún día miremos sonriendo.
-
-Preparé este día porque quería que supieras que lo que siento merece un momento especial. Gracias por ser tú, por lo que compartes conmigo y por todo lo bonito que hemos vivido. Si algo tengo claro, es que me ilusiona mucho lo que todavía nos falta por vivir.
-
-Y ahora sí, después de esta pequeña carta, quiero hacerte una pregunta que sale de todo mi corazón...",
+      carta: "No sé si existe una manera perfecta de poner en palabras lo que alguien significa para uno, pero hoy quiero intentarlo. Me gusta lo que somos cuando estamos juntos: las conversaciones que se alargan, las risas por cualquier cosa, los momentos tranquilos y también todo lo que vamos aprendiendo el uno del otro. Me gusta descubrir nuevas partes de ti y encontrar motivos para admirarte incluso en los detalles más pequeños.No quiero prometerte una historia en la que todo sea perfecto. Quiero ofrecerte algo más real: mis ganas de cuidarnos, de escucharte, de apoyarte, de celebrar tus alegrías y de acompañarte cuando las cosas no sean tan fáciles. Quiero seguir conociéndote, elegirte en los días simples y construir contigo recuerdos que algún día miremos sonriendo.Y ahora sí, después de esta pequeña carta, quiero hacerte una pregunta que sale de todo mi corazón...",
       pregunta: "¿Quieres ser mi novia?",
       respuestaSi: "Entonces que esta sea la primera página de una historia todavía más bonita. Te quiero. ❤️",
       respuestaNo: "Gracias por escucharme y por ser sincera. Lo más importante es que puedas responder desde el corazón."
