@@ -3,11 +3,11 @@
   Puedes cambiar mensajes, claves, actividades, firma y canción.
 */
 window.INVITACION = {
-  nombre: "Mi persona favorita",
+  nombre: "Mi rabispinguis",
   fecha: "7 de enero de 2027",
   fechaApertura: "2026-01-07T00:00:00-05:00",
   frasePortada: "Estás invitada, ponte hermosa",
-  textoPortada: "Mi anorcito, el día de hoy te entrego esta invitación la cuál nos acompañará este próximo 7",
+  textoPortada: "Mi amorcito, el día de hoy te entrego esta invitación la cuál nos acompañará este próximo 7",
   firma: "Preparado con mucho amor, para ti",
 
   // Añadiremos aquí la canción cuando me compartas el enlace o archivo.
@@ -17,9 +17,9 @@ window.INVITACION = {
 
   // Claves de ejemplo: cámbialas por palabras que tú le dirás en persona.
   claveAlmuerzo: "PINGIS",
-  claveSorpresa: "CONTIGO",
-  claveActividades: "NUESTROMOMENTO",
-  claveFinal: "SIEMPRE",
+  claveSorpresa: "A",
+  claveActividades: "A",
+  claveFinal: "A",
 
   etapas: [
     {
