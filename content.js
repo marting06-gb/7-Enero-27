@@ -7,8 +7,8 @@ window.INVITACION = {
   fecha: "7 de enero de 2027",
   fechaApertura: "2026-01-07T00:00:00-05:00",
   frasePortada: "Estás invitada, ponte hermosa",
-  textoPortada: "Mi amorcito, el día de hoy te entrego esta invitación la cuál nos acompañará este próximo 7",
-  firma: "Preparado con mucho amor, para ti",
+  textoPortada: "Mi amorcito, el día de hoy te entrego esta invitación la cuál nos acompañará este próximo:",
+  firma: "Preparado con mucho amor, para mi princesita",
 
   // Añadiremos aquí la canción cuando me compartas el enlace o archivo.
   // Para audio directo, pega una URL que termine en .mp3 o .m4a.
@@ -24,12 +24,12 @@ window.INVITACION = {
   etapas: [
     {
       id: "almuerzo",
-      etiqueta: "Capítulo I · Un comienzo",
-      titulo: "Primero, tú y yo",
-      subtitulo: "Una mesa para dos y todo el tiempo del mundo.",
-      mensaje: "Quiero empezar este día de una forma sencilla: sentados frente a frente, compartiendo algo rico y hablando de esas mil cosas que siempre encontramos para contarnos. A veces, lo más especial no necesita grandes planes; basta con estar al lado de la persona correcta.",
+      etiqueta: "Un almuerzo especial",
+      titulo: "Feliz día mi amor",
+      subtitulo: "Una mesa para dos para compartir y disfrutar.",
+      mensaje: "Mi amorcito, quiero empezar este 7 tan especial, compartiendo un momento muy hermoso juntos, comiendo algo delicoso que sé que te va a gustar y será especial.",
       detalle: "Nuestra primera parada: un almuerzo juntos.",
-      instruccion: "Cuando estemos terminando este primer momento, te daré otra clave."
+      instruccion: "Preparate para la próxima clave."
     },
     {
       id: "sorpresa",
