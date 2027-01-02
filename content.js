@@ -26,7 +26,7 @@ window.INVITACION = {
       etiqueta: "Un almuerzo especial",
       titulo: "Feliz día mi amor",
       subtitulo: "Una mesa para dos para compartir y disfrutar.",
-      mensaje: "Mi amorcito, quiero empezar este 7 tan especial, compartiendo un momento muy hermoso juntos, comiendo algo delicoso que sé que te va a gustar y será especial.",
+      mensaje: "Mi amorcito, quiero empezar este 7 tan especial, compartiendo un momento muy hermoso juntos, comiendo algo delicioso que sé que te va a gustar y será especial.",
       detalle: "Nuestra primera parada: un almuerzo juntos.",
       instruccion: "Preparate para la próxima clave."
     },
